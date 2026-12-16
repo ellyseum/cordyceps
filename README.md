@@ -1,7 +1,7 @@
 # Cordyceps
 
 [![npm version](https://img.shields.io/npm/v/@ellyseum/cordyceps.svg?style=flat-square)](https://www.npmjs.com/package/@ellyseum/cordyceps)
-[![CI](https://img.shields.io/github/actions/workflow/status/ellyseum/cordyceps/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml)
+[![CI](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml/badge.svg)](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Node ^20 || ^22 || ^24](https://img.shields.io/badge/node-%5E20%20%7C%7C%20%5E22%20%7C%7C%20%5E24-brightgreen.svg?style=flat-square)](package.json)
 
