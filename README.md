@@ -1,11 +1,11 @@
 # Cordyceps
 
 [![npm version](https://img.shields.io/npm/v/@ellyseum/cordyceps.svg?style=flat-square)](https://www.npmjs.com/package/@ellyseum/cordyceps)
-[![CI](https://img.shields.io/github/actions/workflow/status/ellyseum/cordyceps/ci.yml?branch=main&style=flat-square&label=ci)](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml)
+[![CI](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml/badge.svg)](https://github.com/ellyseum/cordyceps/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg?style=flat-square)](LICENSE)
 [![Node ^20 || ^22 || ^24](https://img.shields.io/badge/node-%5E20%20%7C%7C%20%5E22%20%7C%7C%20%5E24-brightgreen.svg?style=flat-square)](package.json)
 
-**Local-first agent harness.** A daemon that spawns and drives PTY-based CLI coding agents — Claude Code, Codex, Gemini, Ollama — through a single JSON-RPC 2.0 control plane. Every primitive a human invokes from the shell (spawn, submit, interrupt, approve, kill) is reachable over the same API a manager LLM uses to drive a fleet of peers.
+**Local-first agent harness.** A daemon that spawns and drives PTY-based CLI coding agents (Claude Code, Codex, Gemini, Ollama) through a single JSON-RPC 2.0 control plane. Every primitive a human invokes from the shell (spawn, submit, interrupt, approve, kill) is reachable over the same API a manager LLM uses to drive a fleet of peers.
 
 ## Why this exists
 
@@ -291,15 +291,8 @@ manager plugins, an MCP stdio bridge (experimental framing), and the
 plugin / runtime registries. See [`STATUS.md`](STATUS.md) for what's in
 progress and what's sketched.
 
-## Contributing
-
-Issues and PRs welcome. Read [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
-first if you're touching anything beyond a typo; touching a driver,
-[`docs/DRIVERS.md`](docs/DRIVERS.md); touching a plugin,
-[`docs/PLUGINS.md`](docs/PLUGINS.md).
-
 ## License
 
 MIT — see [`LICENSE`](LICENSE).
 
-Built by [Jocelyn Ellyse](https://github.com/ellyseum).
+Built by [Jocelyn Ellyse](https://github.com/ellyseum). This repository does not accept outside contributions; issues are welcome.

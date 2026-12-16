@@ -2,13 +2,9 @@
 
 ## Reporting a vulnerability
 
-Please report privately to **jocelyn@ellyseum.dev** rather than opening a
-public issue. I'll respond within a few business days. If you don't hear
-back within a week, please feel free to follow up.
-
-You can also use GitHub's private vulnerability reporting on the
-[ellyseum/cordyceps](https://github.com/ellyseum/cordyceps/security/advisories)
-repo.
+Report vulnerabilities privately through this repository's Security tab
+("Report a vulnerability"), not through a public issue. You will get a
+response within a few business days.
 
 ## Supported versions
 
